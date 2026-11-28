@@ -283,21 +283,6 @@ Las siguientes mejoras pueden incluir:
 
 Este proyecto está licenciado bajo la [Licencia MIT](LICENSE).
 
-## 👨‍💻 Autor
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Opera la red. Entiende la plataforma. Automatiza el flujo.
-
-
----
-
 ## 🧭 Alcance actual del repositorio
 
 Herramientas operativas en Python para redes multivendor: recolección, troubleshooting, validación, respaldos y cambios controlados.
