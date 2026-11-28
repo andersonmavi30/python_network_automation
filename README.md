@@ -283,21 +283,6 @@ Next improvements may include:
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Operate the network. Understand the platform. Automate the workflow.
-
-
----
-
 ## 🧭 Current repository scope
 
 Operational Python tooling for multi-vendor networks, including collection, troubleshooting, validation, backups and controlled changes.
