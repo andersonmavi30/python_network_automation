@@ -294,3 +294,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Opera la red. Entiende la plataforma. Automatiza el flujo.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Herramientas operativas en Python para redes multivendor: recolección, troubleshooting, validación, respaldos y cambios controlados.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
