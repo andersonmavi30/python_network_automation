@@ -294,3 +294,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Operate the network. Understand the platform. Automate the workflow.
+
+
+---
+
+## 🧭 Current repository scope
+
+Operational Python tooling for multi-vendor networks, including collection, troubleshooting, validation, backups and controlled changes.
+
+This README is kept aligned with the repository’s current implementation and documentation structure. Contributions, experiments and improvements should preserve reproducibility, security and clear operational intent.
+
+## ✍️ Author
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
